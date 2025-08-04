@@ -1,0 +1,13 @@
+.star-rating h1 {
+  color: #555;
+}
+
+.active {
+  color: #fff700;
+  cursor: pointer;
+}
+
+.inactive {
+  color: rgb(24, 23, 23);
+  cursor: pointer;
+}
